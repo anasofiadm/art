@@ -262,3 +262,360 @@
       font-size: 0.8125rem;
       color: #3a3a3a;
       line-height:
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand" data-i18n="brand">abcd </a>
+      <div class="nav-right">
+        <nav aria-label="Navegación principal" data-i18n-aria="navLabel">
+          <ul class="nav-links">
+            <li><a href="#works" data-i18n="navWorks">obra</a></li>
+            <li><a href="#practice" data-i18n="navPractice">práctica</a></li>
+            <li><a href="#contact" data-i18n="navContact">contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Seleccionar idioma" data-i18n-aria="langGroupLabel">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Presentación" data-i18n-aria="heroLabel">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="eyebrow">Archivo Seleccionado — 2022–2026</p>
+        <h1 data-i18n="heroTitle">Estudios minimalistas en luz, papel y ritmo arquitectónico silencioso.</h1>
+        <p data-i18n="heroSubtitle">
+          Artista visual independiente trabajando entre gelatina de plata, relieve en cal cruda y
+          sistemas lineales generativos. Enfoque en la contención, el espacio negativo y la observación lenta.
+        </p>
+      </div>
+    </section>
+
+    <section id="works" aria-labelledby="works-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="works-heading" class="section-title" data-i18n="worksTitle">Obra Seleccionada</h2>
+          <span class="section-meta" data-i18n="worksMeta">04 Series</span>
+        </div>
+
+        <div class="works-grid" id="works-grid"></div>
+      </div>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="practice-heading" class="section-title" data-i18n="practiceTitle">Práctica y Exposiciones</h2>
+          <span class="section-meta" data-i18n="practiceMeta">Extracto de CV</span>
+        </div>
+
+        <div class="two-col">
+          <div class="about-copy">
+            <p data-i18n="aboutP1">
+              Mi trabajo prescinde del ornamento para aislar proporción, grano y silencio. Cada obra
+              parte de una restricción estricta —un número fijo de trazos, una sola fuente de luz o
+              un molde repetible— permitiendo que variaciones sutiles del material sostengan la composición.
+            </p>
+            <p data-i18n="aboutP2">
+              Disponible para exhibiciones en galería, ediciones gráficas, encargos arquitectónicos y
+              colaboraciones editoriales.
+            </p>
+          </div>
+
+          <ul class="list-clean" id="exhibitions-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="contact-heading" class="section-title" data-i18n="contactTitle">Contacto</h2>
+          <span class="section-meta" data-i18n="contactMeta">Consultas y Ediciones</span>
+        </div>
+
+        <div class="contact-row">
+          <a href="mailto:studio@example.com" class="underline-link">studio@example.com</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="underline-link">Instagram</a>
+          <a href="https://are.na" target="_blank" rel="noopener noreferrer" class="underline-link">Are.na</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span data-i18n="footerLeft">© 2026 Camila Rios</span>
+      <span data-i18n="footerRight">IBM Plex Mono · Todos los derechos reservados</span>
+    </div>
+  </footer>
+
+  <script>
+    const TRANSLATIONS = {
+      es: {
+        pageTitle: "Camila Rios — Práctica Visual y Espacial",
+        brand: "camila rios — estudio",
+        navLabel: "Navegación principal",
+        navWorks: "obra",
+        navPractice: "práctica",
+        navContact: "contacto",
+        langGroupLabel: "Seleccionar idioma",
+        heroLabel: "Presentación",
+        eyebrow: "Archivo Seleccionado — 2022–2026",
+        heroTitle: "Estudios minimalistas en luz, papel y ritmo arquitectónico silencioso.",
+        heroSubtitle:
+          "Artista visual independiente trabajando entre gelatina de plata, relieve en cal cruda y sistemas lineales generativos. Enfoque en la contención, el espacio negativo y la observación lenta.",
+        worksTitle: "Obra Seleccionada",
+        worksMeta: "04 Series",
+        works: [
+          {
+            title: "Divisiones de Horizonte I–VI",
+            year: "2026",
+            medium: "Copia a la gelatina de plata sobre algodón · 60 × 80 cm",
+            note: "Estudios costeros de larga exposición que reducen el movimiento de la marea a franjas tonales y una sola línea de horizonte.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <rect x="24" y="20" width="152" height="110" />
+                <line x1="24" y1="75" x2="176" y2="75" />
+                <line x1="100" y1="20" x2="100" y2="130" />
+                <circle cx="100" cy="75" r="28" />
+              </svg>`
+          },
+          {
+            title: "Tensión Paralela",
+            year: "2025",
+            medium: "Tinta pigmentaria sobre papel kozo japonés · 45 × 60 cm",
+            note: "Desplazamientos angulares incrementales trazados a mano para observar cómo grados mínimos alteran la profundidad percibida.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <line x1="36" y1="120" x2="164" y2="30" />
+                <line x1="54" y1="120" x2="164" y2="43" />
+                <line x1="72" y1="120" x2="164" y2="56" />
+                <line x1="90" y1="120" x2="164" y2="69" />
+                <line x1="108" y1="120" x2="164" y2="82" />
+                <line x1="126" y1="120" x2="164" y2="95" />
+              </svg>`
+          },
+          {
+            title: "Estudio de Umbral #09",
+            year: "2024",
+            medium: "Cal vaciada y grafito · 50 × 50 × 4 cm",
+            note: "Rebajes rectangulares concéntricos que captan la luz oblicua de la tarde sobre superficies calcáreas mate.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <rect x="45" y="25" width="110" height="100" />
+                <rect x="65" y="42" width="70" height="66" />
+                <rect x="85" y="58" width="30" height="34" />
+              </svg>`
+          },
+          {
+            title: "Notación de Intervalo",
+            year: "2023",
+            medium: "Dibujo en plotter sobre vitela · Edición de 5",
+            note: "Interferencia ondulatoria algorítmica traducida en trazos continuos finos sobre papel translúcido.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <path d="M 30 105 Q 65 25 100 75 T 170 45" />
+                <path d="M 30 115 Q 65 35 100 85 T 170 55" stroke-dasharray="3 3" />
+              </svg>`
+          }
+        ],
+        practiceTitle: "Práctica y Exposiciones",
+        practiceMeta: "Extracto de CV",
+        aboutP1:
+          "Mi trabajo prescinde del ornamento para aislar proporción, grano y silencio. Cada obra parte de una restricción estricta —un número fijo de trazos, una sola fuente de luz o un molde repetible— permitiendo que variaciones sutiles del material sostengan la composición.",
+        aboutP2:
+          "Disponible para exhibiciones en galería, ediciones gráficas, encargos arquitectónicos y colaboraciones editoriales.",
+        exhibitions: [
+          { year: "2026", title: "Geometría Silenciosa (Individual)", place: "Galería Norte, Buenos Aires" },
+          { year: "2025", title: "Papel, Piedra, Intervalo", place: "Espacio Mínimo, Montevideo" },
+          { year: "2024", title: "Superficies Monocromas", place: "Centro Cultural Contemporáneo, Córdoba" }
+        ],
+        contactTitle: "Contacto",
+        contactMeta: "Consultas y Ediciones",
+        footerLeft: "© 2026 Camila Rios",
+        footerRight: "IBM Plex Mono · Todos los derechos reservados"
+      },
+      en: {
+        pageTitle: "Camila Rios — Visual & Spatial Practice",
+        brand: "camila rios — studio",
+        navLabel: "Primary navigation",
+        navWorks: "works",
+        navPractice: "practice",
+        navContact: "contact",
+        langGroupLabel: "Select language",
+        heroLabel: "Introduction",
+        eyebrow: "Selected Archive — 2022–2026",
+        heroTitle: "Minimalist studies in light, paper, and quiet architectural rhythm.",
+        heroSubtitle:
+          "Independent visual artist working across silver gelatin printmaking, raw lime relief, and generative line systems. Focused on restraint, negative space, and slow observation.",
+        worksTitle: "Selected Works",
+        worksMeta: "04 Series",
+        works: [
+          {
+            title: "Horizon Divisions I–VI",
+            year: "2026",
+            medium: "Silver gelatin print on cotton rag · 60 × 80 cm",
+            note: "Long-exposure coastal studies reducing tidal movement to tonal bands and a single horizon line.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <rect x="24" y="20" width="152" height="110" />
+                <line x1="24" y1="75" x2="176" y2="75" />
+                <line x1="100" y1="20" x2="100" y2="130" />
+                <circle cx="100" cy="75" r="28" />
+              </svg>`
+          },
+          {
+            title: "Parallel Tension",
+            year: "2025",
+            medium: "Pigment ink on archival Japanese kozo · 45 × 60 cm",
+            note: "Incremental angular shifts plotted by hand to examine how tiny degrees alter perceived depth.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <line x1="36" y1="120" x2="164" y2="30" />
+                <line x1="54" y1="120" x2="164" y2="43" />
+                <line x1="72" y1="120" x2="164" y2="56" />
+                <line x1="90" y1="120" x2="164" y2="69" />
+                <line x1="108" y1="120" x2="164" y2="82" />
+                <line x1="126" y1="120" x2="164" y2="95" />
+              </svg>`
+          },
+          {
+            title: "Threshold Study #09",
+            year: "2024",
+            medium: "Cast lime plaster and graphite · 50 × 50 × 4 cm",
+            note: "Nested rectangular recesses catching oblique afternoon light across matte chalk surfaces.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <rect x="45" y="25" width="110" height="100" />
+                <rect x="65" y="42" width="70" height="66" />
+                <rect x="85" y="58" width="30" height="34" />
+              </svg>`
+          },
+          {
+            title: "Interval Notation",
+            year: "2023",
+            medium: "Plotter drawing on vellum · Edition of 5",
+            note: "Algorithmic wave interference translated into fine continuous pen strokes on translucent paper.",
+            svg: `
+              <svg viewBox="0 0 200 150" stroke-width="1.2">
+                <path d="M 30 105 Q 65 25 100 75 T 170 45" />
+                <path d="M 30 115 Q 65 35 100 85 T 170 55" stroke-dasharray="3 3" />
+              </svg>`
+          }
+        ],
+        practiceTitle: "Practice & Exhibitions",
+        practiceMeta: "CV Excerpt",
+        aboutP1:
+          "My work strips away ornament to isolate proportion, grain, and silence. Each piece begins with a strict constraint—a fixed number of strokes, a single light source, or a repeatable mold—allowing subtle material variations to carry the composition.",
+        aboutP2:
+          "Available for gallery exhibitions, print editions, architectural commissions, and editorial collaborations.",
+        exhibitions: [
+          { year: "2026", title: "Quiet Geometry (Solo)", place: "Galería Norte, Buenos Aires" },
+          { year: "2025", title: "Paper, Stone, Interval", place: "Espacio Mínimo, Montevideo" },
+          { year: "2024", title: "Monochrome Surfaces", place: "Centro Cultural Contemporáneo, Córdoba" }
+        ],
+        contactTitle: "Contact",
+        contactMeta: "Inquiries & Prints",
+        footerLeft: "© 2026 Camila Rios",
+        footerRight: "IBM Plex Mono · All rights reserved"
+      }
+    };
+
+    const STORAGE_KEY = "portfolio_lang";
+    const DEFAULT_LANG = "es";
+
+    function resolveInitialLang() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved && TRANSLATIONS[saved]) return saved;
+      } catch (_) {}
+      return DEFAULT_LANG;
+    }
+
+    function renderWorks(items) {
+      const grid = document.getElementById("works-grid");
+      grid.innerHTML = items
+        .map(
+          (item) => `
+            <article class="work-card">
+              <div class="plate" aria-hidden="true">${item.svg}</div>
+              <div class="work-meta-top">
+                <h3 class="work-title">${item.title}</h3>
+                <span class="work-year">${item.year}</span>
+              </div>
+              <p class="work-medium">${item.medium}</p>
+              <p class="work-note">${item.note}</p>
+            </article>`
+        )
+        .join("");
+    }
+
+    function renderExhibitions(items) {
+      const list = document.getElementById("exhibitions-list");
+      list.innerHTML = items
+        .map(
+          (ex) => `
+            <li>
+              <span class="list-year">${ex.year}</span>
+              <div>
+                <span>${ex.title}</span>
+                <span class="list-sub">${ex.place}</span>
+              </div>
+            </li>`
+        )
+        .join("");
+    }
+
+    function applyLanguage(lang) {
+      const dict = TRANSLATIONS[lang] || TRANSLATIONS[DEFAULT_LANG];
+      document.documentElement.lang = lang;
+      document.title = dict.pageTitle;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-aria");
+        if (dict[key] !== undefined) {
+          el.setAttribute("aria-label", dict[key]);
+        }
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        const isActive = btn.getAttribute("data-lang") === lang;
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+
+      renderWorks(dict.works);
+      renderExhibitions(dict.exhibitions);
+
+      try {
+        localStorage.setItem(STORAGE_KEY, lang);
+      } catch (_) {}
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextLang = btn.getAttribute("data-lang");
+        if (TRANSLATIONS[nextLang]) {
+          applyLanguage(nextLang);
+        }
+      });
+    });
+
+    applyLanguage(resolveInitialLang());
+  </script>
+</body>
+</html>          
